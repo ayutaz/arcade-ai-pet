@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.12.13,<3.13"
 dependencies = [
   "dacvae",
-  "datasets==4.5.0",
+  "datasets==5.0.1",
   "gradio==6.6.0",
   "huggingface-hub==0.36.2",
   "llvmlite==0.46.0",
