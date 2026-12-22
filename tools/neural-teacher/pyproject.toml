@@ -5,7 +5,7 @@ requires-python = ">=3.12.13,<3.13"
 dependencies = [
   "dacvae",
   "datasets==4.5.0",
-  "gradio==6.6.0",
+  "gradio==6.16.0",
   "huggingface-hub==0.36.2",
   "llvmlite==0.46.0",
   "numba==0.63.1",
